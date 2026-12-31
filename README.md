@@ -85,3 +85,7 @@ It will be a web page that runs in the browser, with no account or internet conn
 - Calculation questions with numbers to work out
 - Choosing which topics or ACCA paper to practise
 - A practice mode with unlimited fuel
+
+## Game idea
+Answer ACCA formula questions to fly around the world.
+Right answer: travel further. Wrong answer: lose fuel.
